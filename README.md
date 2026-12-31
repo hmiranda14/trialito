@@ -1,5 +1,11 @@
 # Trialito - ASIO 3 Audio Devices
 
+> **Based on [Dualito](https://github.com/80Legacy/dualito-asio-dual-audio-devices), created by [80Legacy](https://github.com/80Legacy).**
+> The core of this driver is their work. Trialito extends it from two devices to three. See [CREDITS](CREDITS.md).
+>
+> **Basado en [Dualito](https://github.com/80Legacy/dualito-asio-dual-audio-devices), creado por [80Legacy](https://github.com/80Legacy).**
+> La base de este driver es su trabajo. Trialito lo amplía de dos equipos a tres.
+
 **Use up to three audio interfaces at the same time in one Windows DAW.** Trialito is a free, open-source
 64-bit ASIO driver that joins up to three ASIO interfaces, even from different brands, into one device.
 
