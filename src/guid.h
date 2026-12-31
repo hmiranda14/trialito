@@ -1,0 +1,6 @@
+#pragma once
+#include <guiddef.h>
+// {60880289-BCBC-4B9A-A385-6FC9CE6E9942}
+inline constexpr GUID CLSID_Trialito = {0x60880289, 0xbcbc, 0x4b9a, {0xa3, 0x85, 0x6f, 0xc9, 0xce, 0x6e, 0x99, 0x42}};
+// The original Dualito, which can be installed at the same time: {5C0B7F6E-2D41-4B7A-9E63-6A1D0F9C27B4}
+inline constexpr GUID CLSID_Dualito = {0x5c0b7f6e, 0x2d41, 0x4b7a, {0x9e, 0x63, 0x6a, 0x1d, 0x0f, 0x9c, 0x27, 0xb4}};
